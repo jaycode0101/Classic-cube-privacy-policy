@@ -55,7 +55,7 @@ If we update this Privacy Policy, the changes will be posted here with an update
 
 If you have any questions about this Privacy Policy, please contact us at:
 
-**Email:** jayeshdev.apps@gmail.com
+**Email:** support.eventhorizon@gmail.com
 
 ---
 
